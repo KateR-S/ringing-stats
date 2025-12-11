@@ -1,0 +1,1845 @@
+[{:type :element,
+  :attrs {:id "page-container"},
+  :tag :div,
+  :content
+  [{:type :element,
+    :attrs {:id "show-advanced-search"},
+    :tag :div,
+    :content
+    [{:type :element,
+      :attrs {:id "show-navigation"},
+      :tag :div,
+      :content
+      [{:type :element,
+        :attrs {:id "show-search"},
+        :tag :div,
+        :content
+        [{:type :element,
+          :attrs nil,
+          :tag :header,
+          :content
+          [{:type :element,
+            :attrs {:class "header-content"},
+            :tag :div,
+            :content
+            [{:type :element,
+              :attrs {:class "topnav", :id "topnav"},
+              :tag :nav,
+              :content
+              [{:type :element,
+                :attrs
+                {:class "header-icon header-icon-close smallscreen",
+                 :href "#"},
+                :tag :a,
+                :content ["✖"]}
+               {:type :element,
+                :attrs nil,
+                :tag :ul,
+                :content
+                [{:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/"},
+                    :tag :a,
+                    :content ["Home"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/about"},
+                    :tag :a,
+                    :content ["About Dove"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/dove"},
+                    :tag :a,
+                    :content ["Towers"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/frames"},
+                    :tag :a,
+                    :content ["Frames"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/bells"},
+                    :tag :a,
+                    :content ["Bells"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founders"},
+                    :tag :a,
+                    :content ["Founders"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/projects"},
+                    :tag :a,
+                    :content ["Projects"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/sitemap"},
+                    :tag :a,
+                    :content ["Site Map"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :li,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/help/"},
+                    :tag :a,
+                    :content ["Help"]}]}]}]}
+             {:type :element,
+              :attrs
+              {:title "Menu",
+               :href "#show-navigation",
+               :class
+               "header-icon header-icon-topnav-open smallscreen"},
+              :tag :a,
+              :content ["≡"]}
+             {:type :element,
+              :attrs {:href "/", :class "title"},
+              :tag :a,
+              :content
+              ["Dove’s Guide"
+               {:type :element,
+                :attrs {:class "widescreen"},
+                :tag :span,
+                :content [" for Church Bell Ringers"]}]}
+             {:type :element,
+              :attrs {:class "search right"},
+              :tag :nav,
+              :content
+              [{:type :element,
+                :attrs
+                {:title "Search",
+                 :href "#show-search",
+                 :class
+                 "header-icon header-icon-search-open smallscreen"},
+                :tag :a,
+                :content ["⚲"]}
+               {:type :element,
+                :attrs
+                {:class "header-search",
+                 :action "/towers",
+                 :method "get",
+                 :id "headsearch"},
+                :tag :form,
+                :content
+                [{:type :element,
+                  :attrs
+                  {:id "text",
+                   :name "text",
+                   :value "",
+                   :placeholder "Search towers",
+                   :title
+                   "Search for: GB grid reference, full GB postcode, church dedication, TowerBase ID, Dove tower ID, or additional ring information.",
+                   :type "text"},
+                  :tag :input,
+                  :content nil}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :noscript,
+                  :content
+                  [{:type :element,
+                    :attrs
+                    {:type "submit",
+                     :class "green",
+                     :name "Submit",
+                     :value " Go "},
+                    :tag :input,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs
+                  {:href "#",
+                   :class "header-icon header-icon-close smallscreen"},
+                  :tag :a,
+                  :content ["✖"]}]}]}]}]}]}]}
+     {:type :element,
+      :attrs nil,
+      :tag :main,
+      :content
+      ["  "
+       {:type :element,
+        :attrs {:id "tower", :class "panel pad wide"},
+        :tag :div,
+        :content
+        ["\n    "
+         {:type :element,
+          :attrs {:class "header"},
+          :tag :div,
+          :content [" St Marychurch, Devon, S Mary V     "]}
+         "\n    "
+         {:type :element,
+          :attrs {:class "table-scroller"},
+          :tag :div,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:class "stripe sidehead"},
+            :tag :table,
+            :content
+            ["\n      "
+             {:type :element,
+              :attrs nil,
+              :tag :tbody,
+              :content
+              [{:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Place"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs nil,
+                    :tag :b,
+                    :content ["St Marychurch"]}
+                   {:type :element, :attrs nil, :tag :br, :content nil}
+                   "S Mary V"
+                   {:type :element, :attrs nil, :tag :br, :content nil}
+                   " "
+                   {:type :element,
+                    :attrs {:class "label"},
+                    :tag :span,
+                    :content
+                    [{:type :element,
+                      :attrs nil,
+                      :tag :em,
+                      :content ["or"]}]}
+                   " Torquay"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Unitary authority"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Torbay"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Lieutenancy area"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Devon"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Country"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["England"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Historic county"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Devon"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Dove tower ID"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["15054"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Rings"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs nil,
+                    :tag :b,
+                    :content ["10 (full-circle ring)"]}
+                   ", tenor 17–1–24 "
+                   {:type :element,
+                    :attrs {:class "label"},
+                    :tag :span,
+                    :content ["in"]}
+                   " E"
+                   {:type :element,
+                    :attrs
+                    {:class "control loffset", :href "#ring-5055"},
+                    :tag :a,
+                    :content ["See below"]}
+                   {:type :element,
+                    :attrs nil,
+                    :tag :br,
+                    :content nil}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Frames"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  ["1"
+                   {:type :element,
+                    :attrs {:class "control loffset", :href "#frames"},
+                    :tag :a,
+                    :content ["See below"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Grid reference"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["SX918659"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Latitude & longitude"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  ["50.48362, -3.52604"
+                   {:type :element,
+                    :attrs {:class "control loffset"},
+                    :tag :span,
+                    :content
+                    ["View on "
+                     {:type :element,
+                      :attrs
+                      {:rel "nofollow",
+                       :href
+                       "/map?lat=50.48362&long=-3.52604&ring_type=english"},
+                      :tag :a,
+                      :content ["map"]}
+                     ", or get directions from "
+                     {:type :element,
+                      :attrs
+                      {:href
+                       "http://maps.google.com/maps?daddr=50.48362%2C-3.52604",
+                       :target "_blank"},
+                      :tag :a,
+                      :content ["Google Maps"]}]}
+                   {:type :element,
+                    :attrs
+                    {:rel "nofollow",
+                     :class "control loffset",
+                     :href
+                     "/towers?lat=50.48362&long=-3.52604&ring_type=english"},
+                    :tag :a,
+                    :content ["List nearest towers"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Satnav lat & long"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  ["No optimised destination for satellite navigation has been submitted"
+                   {:type :element,
+                    :attrs
+                    {:class "control loffset",
+                     :href "/satNav/satnavGoogle.php?tower=15054"},
+                    :tag :a,
+                    :content ["Add details"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Postcode"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["TQ1 4QX"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Diocese"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Exeter"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Church"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Church of England"]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Listed grade"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  ["II by "
+                   {:type :element,
+                    :attrs
+                    {:href
+                     "https://historicengland.org.uk/listing/the-list/list-entry/1206774",
+                     :target "_blank"},
+                    :tag :a,
+                    :content ["Historic England"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Church heritage record"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs
+                    {:href
+                     "https://facultyonline.churchofengland.org//CHR/ChurchDetails.aspx?id=5096",
+                     :target "_blank"},
+                    :tag :a,
+                    :content ["5096"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Affiliation"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs
+                    {:href "https://devonringers.org.uk/",
+                     :target "_blank"},
+                    :tag :a,
+                    :content ["Guild of Devonshire Ringers"]}]}
+                 "\n  "]}
+               "\n  "
+               {:type :element,
+                :attrs {:valign "top"},
+                :tag :tr,
+                :content
+                ["\n    "
+                 {:type :element,
+                  :attrs {:align "left", :class "label"},
+                  :tag :td,
+                  :content ["Performances"]}
+                 "    "
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs
+                    {:href
+                     "https://bb.ringingworld.co.uk/search?dove_tower=15054",
+                     :target "_blank"},
+                    :tag :a,
+                    :content ["Search for performances on BellBoard"]}
+                   {:type :element, :attrs nil, :tag :br, :content nil}
+                   {:type :element,
+                    :attrs {:class "small middot"},
+                    :tag :div,
+                    :content
+                    ["As of last night, BellBoard listed 167 performances here, of which "
+                     {:type :element,
+                      :attrs
+                      {:href
+                       "https://bb.ringingworld.co.uk/search?dove_tower=15054&length=peal",
+                       :target "_blank"},
+                      :tag :a,
+                      :content ["41"]}
+                     " were peals and "
+                     {:type :element,
+                      :attrs
+                      {:href
+                       "https://bb.ringingworld.co.uk/search?dove_tower=15054&from=2+years+ago",
+                       :target "_blank"},
+                      :tag :a,
+                      :content ["15"]}
+                     " were in the last two years"]}]}
+                 "\n  "]}
+               "\n    "]}]}
+           "\n    "]}
+         "\n  "]}
+       "\n  "
+       {:type :element,
+        :attrs {:id "ring-5055", :class "panel pad wide"},
+        :tag :div,
+        :content
+        ["\n      "
+         {:type :element,
+          :attrs {:class "header"},
+          :tag :div,
+          :content [" Ring of 10, tenor 17–1–24 in E "]}
+         "\n\n  "
+         {:type :element,
+          :attrs {:class "stripe sidehead"},
+          :tag :table,
+          :content
+          ["\n      "
+           {:type :element,
+            :attrs nil,
+            :tag :tbody,
+            :content
+            [{:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["Bells"]}
+               "    "
+               {:type :element,
+                :attrs nil,
+                :tag :td,
+                :content
+                [{:type :element,
+                  :attrs nil,
+                  :tag :b,
+                  :content ["10 (full-circle ring)"]}
+                 {:type :element,
+                  :attrs
+                  {:class "control loffset",
+                   :rel "nofollow",
+                   :href "/bellRegForm.php?ring=5055"},
+                  :tag :a,
+                  :content ["Edit details"]}]}
+               "\n  "]}
+             "\n  "
+             {:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["Tenor"]}
+               "    "
+               {:type :element,
+                :attrs nil,
+                :tag :td,
+                :content
+                ["17–1–24 (1956 lb "
+                 {:type :element, :attrs nil, :tag :i, :content ["or"]}
+                 " 887 kg) "
+                 {:type :element,
+                  :attrs {:class "label"},
+                  :tag :span,
+                  :content ["in"]}
+                 " E (658.0 Hz)"]}
+               "\n  "]}
+             "\n  "
+             {:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["All rings"]}
+               "    "
+               {:type :element,
+                :attrs nil,
+                :tag :td,
+                :content
+                [{:type :element,
+                  :attrs nil,
+                  :tag :table,
+                  :content
+                  [{:type :element,
+                    :attrs nil,
+                    :tag :tbody,
+                    :content
+                    [{:type :element,
+                      :attrs nil,
+                      :tag :tr,
+                      :content
+                      [{:type :element,
+                        :attrs nil,
+                        :tag :td,
+                        :content
+                        [{:type :element,
+                          :attrs nil,
+                          :tag :b,
+                          :content ["10"]}]}
+                       {:type :element,
+                        :attrs nil,
+                        :tag :td,
+                        :content ["17–1–24 in E"]}
+                       {:type :element,
+                        :attrs
+                        {:class "bells-ref highlight-link",
+                         :data-bells
+                         "6884,43139,43138,43137,43136,43135,43134,43133,43132,43131"},
+                        :tag :td,
+                        :content ["10 as tenor"]}]}
+                     {:type :element,
+                      :attrs nil,
+                      :tag :tr,
+                      :content
+                      [{:type :element,
+                        :attrs nil,
+                        :tag :td,
+                        :content
+                        [{:type :element,
+                          :attrs nil,
+                          :tag :b,
+                          :content ["6"]}]}
+                       {:type :element,
+                        :attrs nil,
+                        :tag :td,
+                        :content ["6–3–10 in B"]}
+                       {:type :element,
+                        :attrs
+                        {:class "bells-ref highlight-link",
+                         :data-bells
+                         "43136,43135,43134,43133,43132,43131"},
+                        :tag :td,
+                        :content ["6 as tenor"]}]}]}]}]}
+               "\n  "]}
+             "\n  "
+             {:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["Practices"]}
+               "    "
+               {:type :element, :attrs nil, :tag :td, :content ["Tue"]}
+               "\n  "]}
+             "\n  "
+             {:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["Overhauled"]}
+               "    "
+               {:type :element,
+                :attrs nil,
+                :tag :td,
+                :content
+                [{:type :element,
+                  :attrs nil,
+                  :tag :div,
+                  :content ["1987 by John Taylor & Co"]}]}
+               "\n  "]}
+             "\n  "
+             {:type :element,
+              :attrs {:valign "top"},
+              :tag :tr,
+              :content
+              ["\n    "
+               {:type :element,
+                :attrs {:align "left", :class "label"},
+                :tag :td,
+                :content ["Peals"]}
+               "    "
+               {:type :element,
+                :attrs nil,
+                :tag :td,
+                :content
+                [{:type :element,
+                  :attrs
+                  {:href
+                   "https://felstead.cccbr.org.uk/tbid.php?tid=4605",
+                   :target "_blank"},
+                  :tag :a,
+                  :content
+                  ["View 53 peals in the Felstead Database"]}]}
+               "\n  "]}
+             "\n  "]}]}
+         "\n    "
+         {:type :element,
+          :attrs {:class "table-scroller"},
+          :tag :div,
+          :content
+          ["\n      "
+           {:type :element,
+            :attrs {:class "stripe"},
+            :tag :table,
+            :content
+            ["\n        "
+             {:type :element,
+              :attrs {:class "header2"},
+              :tag :thead,
+              :content
+              [{:type :element,
+                :attrs nil,
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Bell"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Weight"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Nominal"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Note"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Diameter"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Dated"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Founder"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Canons"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Turning"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Hanging"]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               "        "]}
+             "\n    \n        "
+             {:type :element,
+              :attrs nil,
+              :tag :tbody,
+              :content
+              [{:type :element,
+                :attrs
+                {:id "bell-43131", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["1"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "585 lb or 265 kg"},
+                    :tag :span,
+                    :content ["5–0–25"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "G♯-11 cents"},
+                    :tag :span,
+                    :content ["1651.5"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["G♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["26.00″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1989"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/250"},
+                    :tag :a,
+                    :content ["Whitechapel Bell Foundry"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Flat crown without canons"},
+                    :tag :span,
+                    :content ["F"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43132", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["2"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "635 lb or 288 kg"},
+                    :tag :span,
+                    :content ["5–2–19"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "F♯+7 cents"},
+                    :tag :span,
+                    :content ["1486.5"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["F♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["28.00″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1989"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/250"},
+                    :tag :a,
+                    :content ["Whitechapel Bell Foundry"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Flat crown without canons"},
+                    :tag :span,
+                    :content ["F"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43133", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["3"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "659 lb or 299 kg"},
+                    :tag :span,
+                    :content ["5–3–15"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "E+0 cents"},
+                    :tag :span,
+                    :content ["1319.0"]}]}
+                 {:type :element, :attrs nil, :tag :td, :content ["E"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["29.38″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43134", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["4"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "651 lb or 295 kg"},
+                    :tag :span,
+                    :content ["5–3–7"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "D♯-14 cents"},
+                    :tag :span,
+                    :content ["1234.5"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["D♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["30.25″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43135", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["5"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "707 lb or 321 kg"},
+                    :tag :span,
+                    :content ["6–1–7"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "C♯-17 cents"},
+                    :tag :span,
+                    :content ["1098.0"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["C♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["32.00″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43136", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["6"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "766 lb or 347 kg"},
+                    :tag :span,
+                    :content ["6–3–10"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "B-2 cents"},
+                    :tag :span,
+                    :content ["987.0"]}]}
+                 {:type :element, :attrs nil, :tag :td, :content ["B"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["33.88″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43137", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["7"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "928 lb or 421 kg"},
+                    :tag :span,
+                    :content ["8–1–4"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "A-4 cents"},
+                    :tag :span,
+                    :content ["878.0"]}]}
+                 {:type :element, :attrs nil, :tag :td, :content ["A"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["36.63″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43138", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["8"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "1020 lb or 463 kg"},
+                    :tag :span,
+                    :content ["9–0–12"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "G♯-15 cents"},
+                    :tag :span,
+                    :content ["823.0"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["G♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["38.13″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs
+                {:id "bell-43139", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["9"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "1472 lb or 668 kg"},
+                    :tag :span,
+                    :content ["13–0–16"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "F♯+2 cents"},
+                    :tag :span,
+                    :content ["741.0"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["F♯"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["42.25″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               {:type :element,
+                :attrs {:id "bell-6884", :valign "top", :class "bell"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["10"]}
+                 {:type :element,
+                  :attrs {:class "nowrap"},
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "1956 lb or 887 kg"},
+                    :tag :span,
+                    :content ["17–1–24"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "E-3 cents"},
+                    :tag :span,
+                    :content ["658.0"]}]}
+                 {:type :element, :attrs nil, :tag :td, :content ["E"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["47.13″"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1877"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/founder/139"},
+                    :tag :a,
+                    :content ["John Warner & Sons"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Canons removed"},
+                    :tag :span,
+                    :content ["R"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title ""},
+                    :tag :span,
+                    :content nil}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:title "Full-circle"},
+                    :tag :span,
+                    :content ["FC"]}]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}
+               "      "]}]}
+           "\n    "]}
+         "\n        "
+         {:type :element,
+          :attrs {:class "footer", :align "center"},
+          :tag :div,
+          :content
+          ["\n            Source: JGMS notes; A Higson; B Hibbert(PGD); J Clarke"
+           {:type :element, :attrs nil, :tag :br, :content nil}
+           "\n                  "
+           {:type :element,
+            :attrs {:class "smalltext"},
+            :tag :span,
+            :content ["Contributed by: [John Scott]"]}
+           "\n          "]}
+         "\n    "]}
+       "\n  "
+       {:type :element,
+        :attrs {:class "panel pad wide", :id "frames"},
+        :tag :div,
+        :content
+        ["\n    "
+         {:type :element,
+          :attrs {:class "header"},
+          :tag :div,
+          :content ["Details of frame "]}
+         "\n    "
+         {:type :element,
+          :attrs {:class "table-scroller"},
+          :tag :div,
+          :content
+          [{:type :element,
+            :attrs {:class "stripe"},
+            :tag :table,
+            :content
+            [{:type :element,
+              :attrs {:class "header2"},
+              :tag :thead,
+              :content
+              [{:type :element,
+                :attrs nil,
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Frame"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Bells"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Year"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Material"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Maker"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Truss"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :th,
+                  :content ["Layout"]}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}]}
+             {:type :element,
+              :attrs nil,
+              :tag :tbody,
+              :content
+              [{:type :element,
+                :attrs
+                {:valign "top", :class "frame", :id "frame-6879"},
+                :tag :tr,
+                :content
+                [{:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}
+                 {:type :element, :attrs nil, :tag :td, :content ["1"]}
+                 {:type :element,
+                  :attrs
+                  {:class "bells-ref highlight-link",
+                   :data-bells
+                   "43131,43132,43133,43134,43135,43136,43137,43138,43139,6884"},
+                  :tag :td,
+                  :content ["1,2,3,4,5,6,7,8,9,10"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["1987"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content ["Cast iron"]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs {:href "/contractor/137"},
+                    :tag :a,
+                    :content ["John Taylor & Co"]}]}
+                 {:type :element,
+                  :attrs nil,
+                  :tag :td,
+                  :content
+                  [{:type :element,
+                    :attrs
+                    {:class "truss-help",
+                     :title "Truss type 8.3.A.h",
+                     :data-code "8.3.A.h"},
+                    :tag :span,
+                    :content ["8.3.A.h"]}]}
+                 {:type :element, :attrs nil, :tag :td, :content nil}
+                 {:type :element,
+                  :attrs {:class "highlight-slot"},
+                  :tag :td,
+                  :content nil}]}]}]}]}
+         "    "
+         {:type :element,
+          :attrs nil,
+          :tag :script,
+          :content
+          ["\n    $(function() {\n      $(\".truss-help, .layout-help\").each( function() {\n        var elt = $(this);\n\n        function closer(e) {\n          var id = elt.attr('aria-describedby');\n          if (!$(e.target).closest($('#'+id)).length) {\n            e.stopPropagation();\n            elt.removeClass('highlighted-link');\n            elt.tooltip(\"close\");\n            $('html').off('click', closer);\n            elt.on('click', opener);\n          }\n        }\n\n        function opener(e) {\n          e.stopPropagation();\n          elt.addClass('highlighted-link');\n          elt.tooltip().off('focusout mouseleave');\n          elt.tooltip(\"open\"); \n          elt.off('click', opener);\n          $('html').on('click', closer);\n        }\n\n        elt.tooltip({\n          content: function(callback) {\n            var data = elt.data('popup');\n            var url = elt.hasClass('layout-help') ? '/frame-layout.php' \n                                                  : '/truss-type.php';\n            url = url + '?raw&code=' + elt.data('code');\n            if (data) callback(data);\n            else $.get(url, {}, function(data) { elt.data('popup', data); \n                                                 callback(data); });\n          }\n        });\n\n        elt.on('click', opener);\n      });\n    });\n    "]}
+         "\n  "]}
+       "\n  "
+       {:type :element,
+        :attrs {:id "updates", :class "panel pad wide"},
+        :tag :div,
+        :content
+        ["\n    "
+         {:type :element,
+          :attrs {:class "header"},
+          :tag :div,
+          :content ["Update log "]}
+         "\n            "
+         {:type :element,
+          :attrs {:class "smalltext body"},
+          :tag :div,
+          :content ["Last updated: 03/06/2011"]}
+         "\n          "
+         {:type :element,
+          :attrs {:class "footer small"},
+          :tag :div,
+          :content
+          [{:type :element,
+            :attrs {:href "/updates.php?tower=15054&importance=minor"},
+            :tag :a,
+            :content ["See full public log"]}]}
+         "\n  "]}
+       "\n  "
+       {:type :element,
+        :attrs nil,
+        :tag :script,
+        :content
+        ["\n    var highlightElt = null;\n    function unhighlightBells() {\n      $('.frame').removeClass('highlight');\n      $('.bell').removeClass('highlight');\n      if (highlightElt) {\n        $(highlightElt).removeClass('highlighted-link');\n        highlightElt = null;\n      }\n      $( $(location).attr('hash') ).addClass('highlight');\n    }\n    function highlightBells(elt, store) {\n      unhighlightBells();\n      elt.dataset.bells.split(',').forEach(function (id) {\n        $('#bell-'+id).addClass('highlight');\n      });\n      if (store) { \n        highlightElt = elt;\n        $(elt).addClass('highlighted-link');\n      }\n    }\n    $('.bells-ref').on( 'mouseenter', function() { \n      if (!highlightElt) highlightBells(this, false);\n    });\n    $('.bells-ref').on( 'mouseleave', function() { \n      if (!highlightElt) unhighlightBells(); \n    });\n    $('.bells-ref').on( 'click', function() { \n      if (highlightElt == this) unhighlightBells();\n      else highlightBells(this, true);\n    });\n    $(unhighlightBells());\n  "]}
+       "\n  "
+       {:type :element,
+        :attrs nil,
+        :tag :script,
+        :content
+        ["\n    $(function() {\n      $(\".noteref\").each( function() {\n        var elt = $(this);\n        elt.tooltip({\n          content: $(elt.attr('href')).clone(),\n          items: '*'\n        });\n      });\n    });\n  "]}
+       "\n"]}]}
+   {:type :element,
+    :attrs nil,
+    :tag :footer,
+    :content
+    [{:type :element,
+      :attrs {:class "left smalltext"},
+      :tag :div,
+      :content
+      ["Copyright © 2003–2025 "
+       {:type :element,
+        :attrs {:href "https://cccbr.org.uk/", :target "_blank"},
+        :tag :a,
+        :content ["Central Council of Church Bell Ringers"]}
+       {:type :element, :attrs nil, :tag :br, :content nil}
+       "Content: "
+       {:type :element,
+        :attrs {:href "/contact.php"},
+        :tag :a,
+        :content ["Dove Team"]}
+       " – Programming: Richard Smith & Sid Baldwin."]}
+     {:type :element,
+      :attrs {:class "right smalltext"},
+      :tag :nav,
+      :content
+      [{:type :element,
+        :attrs {:align "right"},
+        :tag :div,
+        :content
+        [{:type :element,
+          :attrs {:href "/downloads"},
+          :tag :a,
+          :content ["Download data"]}]}
+       {:type :element,
+        :attrs nil,
+        :tag :div,
+        :content
+        [{:type :element,
+          :attrs {:href "/admin/", :style "color: #c7e2c7"},
+          :tag :a,
+          :content ["Admin Login"]}
+         "   "
+         {:type :element,
+          :attrs {:href "/credits"},
+          :tag :a,
+          :content ["Acknowledgements"]}]}]}]}]}]

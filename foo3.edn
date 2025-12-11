@@ -1,0 +1,415 @@
+[{:type :element,
+  :attrs {:id "tower", :class "panel pad wide"},
+  :tag :div,
+  :content
+  ["\n    "
+   {:type :element,
+    :attrs {:class "header"},
+    :tag :div,
+    :content [" St Marychurch, Devon, S Mary V     "]}
+   "\n    "
+   {:type :element,
+    :attrs {:class "table-scroller"},
+    :tag :div,
+    :content
+    ["\n    "
+     {:type :element,
+      :attrs {:class "stripe sidehead"},
+      :tag :table,
+      :content
+      ["\n      "
+       {:type :element,
+        :attrs nil,
+        :tag :tbody,
+        :content
+        [{:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Place"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            [{:type :element,
+              :attrs nil,
+              :tag :b,
+              :content ["St Marychurch"]}
+             {:type :element, :attrs nil, :tag :br, :content nil}
+             "S Mary V"
+             {:type :element, :attrs nil, :tag :br, :content nil}
+             " "
+             {:type :element,
+              :attrs {:class "label"},
+              :tag :span,
+              :content
+              [{:type :element,
+                :attrs nil,
+                :tag :em,
+                :content ["or"]}]}
+             " Torquay"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Unitary authority"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["Torbay"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Lieutenancy area"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["Devon"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Country"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["England"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Historic county"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["Devon"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Dove tower ID"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["15054"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Rings"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            [{:type :element,
+              :attrs nil,
+              :tag :b,
+              :content ["10 (full-circle ring)"]}
+             ", tenor 17–1–24 "
+             {:type :element,
+              :attrs {:class "label"},
+              :tag :span,
+              :content ["in"]}
+             " E"
+             {:type :element,
+              :attrs {:class "control loffset", :href "#ring-5055"},
+              :tag :a,
+              :content ["See below"]}
+             {:type :element, :attrs nil, :tag :br, :content nil}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Frames"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            ["1"
+             {:type :element,
+              :attrs {:class "control loffset", :href "#frames"},
+              :tag :a,
+              :content ["See below"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Grid reference"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content ["SX918659"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Latitude & longitude"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            ["50.48362, -3.52604"
+             {:type :element,
+              :attrs {:class "control loffset"},
+              :tag :span,
+              :content
+              ["View on "
+               {:type :element,
+                :attrs
+                {:rel "nofollow",
+                 :href
+                 "/map?lat=50.48362&long=-3.52604&ring_type=english"},
+                :tag :a,
+                :content ["map"]}
+               ", or get directions from "
+               {:type :element,
+                :attrs
+                {:href
+                 "http://maps.google.com/maps?daddr=50.48362%2C-3.52604",
+                 :target "_blank"},
+                :tag :a,
+                :content ["Google Maps"]}]}
+             {:type :element,
+              :attrs
+              {:rel "nofollow",
+               :class "control loffset",
+               :href
+               "/towers?lat=50.48362&long=-3.52604&ring_type=english"},
+              :tag :a,
+              :content ["List nearest towers"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Satnav lat & long"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            ["No optimised destination for satellite navigation has been submitted"
+             {:type :element,
+              :attrs
+              {:class "control loffset",
+               :href "/satNav/satnavGoogle.php?tower=15054"},
+              :tag :a,
+              :content ["Add details"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Postcode"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["TQ1 4QX"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Diocese"]}
+           "    "
+           {:type :element, :attrs nil, :tag :td, :content ["Exeter"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Church"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content ["Church of England"]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Listed grade"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            ["II by "
+             {:type :element,
+              :attrs
+              {:href
+               "https://historicengland.org.uk/listing/the-list/list-entry/1206774",
+               :target "_blank"},
+              :tag :a,
+              :content ["Historic England"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Church heritage record"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            [{:type :element,
+              :attrs
+              {:href
+               "https://facultyonline.churchofengland.org//CHR/ChurchDetails.aspx?id=5096",
+               :target "_blank"},
+              :tag :a,
+              :content ["5096"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Affiliation"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            [{:type :element,
+              :attrs
+              {:href "https://devonringers.org.uk/", :target "_blank"},
+              :tag :a,
+              :content ["Guild of Devonshire Ringers"]}]}
+           "\n  "]}
+         "\n  "
+         {:type :element,
+          :attrs {:valign "top"},
+          :tag :tr,
+          :content
+          ["\n    "
+           {:type :element,
+            :attrs {:align "left", :class "label"},
+            :tag :td,
+            :content ["Performances"]}
+           "    "
+           {:type :element,
+            :attrs nil,
+            :tag :td,
+            :content
+            [{:type :element,
+              :attrs
+              {:href
+               "https://bb.ringingworld.co.uk/search?dove_tower=15054",
+               :target "_blank"},
+              :tag :a,
+              :content ["Search for performances on BellBoard"]}
+             {:type :element, :attrs nil, :tag :br, :content nil}
+             {:type :element,
+              :attrs {:class "small middot"},
+              :tag :div,
+              :content
+              ["As of last night, BellBoard listed 168 performances here, of which "
+               {:type :element,
+                :attrs
+                {:href
+                 "https://bb.ringingworld.co.uk/search?dove_tower=15054&length=peal",
+                 :target "_blank"},
+                :tag :a,
+                :content ["42"]}
+               " were peals and "
+               {:type :element,
+                :attrs
+                {:href
+                 "https://bb.ringingworld.co.uk/search?dove_tower=15054&from=2+years+ago",
+                 :target "_blank"},
+                :tag :a,
+                :content ["13"]}
+               " were in the last two years"]}]}
+           "\n  "]}
+         "\n    "]}]}
+     "\n    "]}
+   "\n  "]}]
